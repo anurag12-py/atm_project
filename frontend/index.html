@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>NexBank ATM</title>
+<link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+<div class="atm-wrap">
+  <div class="atm-body">
+    <div class="card-slot"></div>
+    <div class="atm-bank-name">NexBank ATM</div>
+    <div class="atm-subtitle">SECURE &middot; 24/7 &middot; WORLDWIDE</div>
+
+    <!-- Loader overlay -->
+    <div id="loader" class="loader hidden">
+      <div class="spinner"></div>
+      <span id="loader-msg">Processing...</span>
+    </div>
+
+    <div class="atm-screen" id="screen">
+      <div id="screen-content"></div>
+    </div>
+
+    <div id="controls"></div>
+
+    <div class="status-bar">
+      <div style="display:flex;align-items:center;gap:6px">
+        <div class="status-dot" id="status-dot"></div>
+        <span class="status-text" id="status-text">ONLINE</span>
+      </div>
+      <span class="status-text" id="clock"></span>
+    </div>
+  </div>
+</div>
+<script src="js/api.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "nexbank-atm",
+  "version": "1.0.0",
+  "description": "NexBank ATM — Full Stack (HTML/CSS/JS frontend + Node.js server + C++ engine)",
+  "main": "backend/server.js",
+  "scripts": {
+    "build": "cd cpp_engine && g++ -o atm_engine atm_engine.cpp -std=c++14",
+    "start": "node backend/server.js",
+    "dev":   "node backend/server.js"
+  },
+  "engines": { "node": ">=14.0.0" },
+  "keywords": ["atm", "cpp", "nodejs", "simulation"],
+  "license": "MIT"
+}
